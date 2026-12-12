@@ -2,4 +2,6 @@
 config.bat
 node_modules
 !.env.example
+.env
+.env.*
 !.env.example
