@@ -3,3 +3,5 @@ config.bat
 node_modules
 !.env.example
 !.env.example
+
+# security: never commit editor auto-run tasks
